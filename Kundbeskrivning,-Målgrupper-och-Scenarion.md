@@ -1,4 +1,4 @@
-Welcome to the TranansBBQ.
+Welcome to TranansBBQ.
 
 Kundbeskrivning: 
 
