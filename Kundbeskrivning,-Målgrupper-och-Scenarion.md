@@ -10,8 +10,11 @@ Gemensamma mål: Alla målgrupper består av människor som vill äta god och br
 
 Individuella mål för grupperna: 
 Stora sällskap: Vill veta om/när de kan boka bord så att alla i sällskapet kan sitta nära varandra. 
+
 Familjer: Vill kunna boka bord som "garanterar" att de får äta en lugn måltid tillsammans i lugn och ro.
+
 Dates: Vill kunna boka ett avskiljt bord så att de kan sitta lite avskiljt från resten av kunderna på restaurangen.
+
 Allergiker: Vill veta om ämnen de är allergiska mot finns i maten de vill äta. 
 
 
