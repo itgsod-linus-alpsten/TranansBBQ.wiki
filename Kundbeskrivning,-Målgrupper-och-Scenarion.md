@@ -11,6 +11,7 @@ Stora sällskap är bland annat olika sorters firanden (födelsedagar, student, 
 Gemensamma mål: Alla målgrupper består av människor som vill äta god och bra mat. Vill kunna boka bord, men även veta vad för slags mat som finns och om de kan äta maten (allergier osv). De vill även veta hur man hittar till restaurangen.
 
 Individuella mål för grupperna: 
+
 Stora sällskap: Vill veta om/när de kan boka bord så att alla i sällskapet kan sitta nära varandra. 
 
 Familjer: Vill kunna boka bord som "garanterar" att de får äta en lugn måltid tillsammans i lugn och ro.
