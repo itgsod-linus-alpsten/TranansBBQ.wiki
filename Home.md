@@ -1,4 +1,3 @@
-Welcome to the TranansBBQ wiki!
 Kundbeskrivning: 
 Kunden äger en restaurang som heter Tranan, där serverar de ganska vågade BBQ rätter. Mål för kunden är att tjäna pengar, främst genom att öka efterfrågan på att äta på deras restaurang. 
 
